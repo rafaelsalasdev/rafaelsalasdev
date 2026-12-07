@@ -1,6 +1,5 @@
 ﻿# 👨‍💻 Jhon Rafael Salas Ara
-
-**Estudiante de Ingeniería de Sistemas** · Instituto Tecnológico INCOS — Trinidad (Beni), Bolivia
+Trinidad (Beni), Bolivia
 
 Desarrollo aplicaciones de escritorio, web y móviles. Me interesa el software que resuelve problemas reales de negocios locales: gestión, pedidos, reservas y trazabilidad.
 
